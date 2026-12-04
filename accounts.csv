@@ -1,0 +1,3 @@
+type,accountNumber,holderName,balance,minimumBalance,annualInterestRate
+SAVINGS,SB1001,Ananya Rao,24500.00,5000.00,0.04
+CHECKING,CB2001,Rahul Verma,13500.00,1000.00,0

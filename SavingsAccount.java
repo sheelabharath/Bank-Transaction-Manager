@@ -1,0 +1,3 @@
+package com.codenova.bank.model;
+import java.math.*;
+public final class SavingsAccount extends Account {private final BigDecimal annualInterestRate;public SavingsAccount(String n,String h,BigDecimal opening,BigDecimal min,BigDecimal rate){super(n,h,opening,min);if(rate==null||rate.signum()<0||rate.compareTo(BigDecimal.ONE)>0)throw new IllegalArgumentException("Interest rate must be between 0 and 1");annualInterestRate=rate;}public String getAccountType(){return "SAVINGS";}public BigDecimal calculateInterest(){return getBalance().multiply(annualInterestRate).divide(new BigDecimal("12"),2,RoundingMode.HALF_UP);} public BigDecimal getAnnualRate(){return annualInterestRate;} }

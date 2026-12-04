@@ -1,0 +1,9 @@
+=== CODENOVA BANK MANAGER ===
+SB1001 | Ananya Rao | SAVINGS | balance ₹25000.00
+CB2001 | Rahul Verma | CHECKING | balance ₹12000.00
+Handled business rule: Withdrawal rejected: minimum balance must be maintained
+
+Transactions: 4
+SB1001 closing balance: ₹24500.00
+CB2001 closing balance: ₹13500.00
+Statement exported to output/statement.csv
